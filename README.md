@@ -14,6 +14,8 @@ For each requirement the mapping gives the ISO 27001 clauses and Annex A control
 | [`mapping/nis2_to_iso27001.csv`](mapping/nis2_to_iso27001.csv) | NIS2 Art. 20, 21(2)(a)–(j) and 23 → ISO 27001 clauses / Annex A controls, coverage level, gaps |
 | [`mapping/dora_to_iso27001.csv`](mapping/dora_to_iso27001.csv) | DORA pillars and key articles → ISO 27001, coverage level, gaps |
 | [`gap_summary.md`](gap_summary.md) | The regulation-specific items an ISO 27001 ISMS does **not** cover by itself |
+| [`mapping/soc2_to_iso27001.csv`](mapping/soc2_to_iso27001.csv) | SOC 2 Trust Services Criteria (CC1–CC9, A1, C1, PI1, P) → ISO 27001:2022, coverage level, gaps |
+| [`soc2_vs_iso27001.md`](soc2_vs_iso27001.md) | SOC 2 vs ISO 27001: how they differ and what to add to an ISMS to pass SOC 2 |
 
 ## Coverage scale
 
