@@ -1,11 +1,12 @@
-# NIS2 & DORA → ISO/IEC 27001:2022 mapping
+# NIS2, DORA & SOC 2 → ISO/IEC 27001:2022 mapping
 
-A practical crosswalk showing how an organisation that already runs (or is building) an ISO/IEC 27001:2022 ISMS can reuse it to meet two EU regulations:
+A practical crosswalk showing how an organisation that already runs (or is building) an ISO/IEC 27001:2022 ISMS can reuse it to meet two EU regulations and the US SOC 2 attestation:
 
 - **NIS2**: Directive (EU) 2022/2555, Article 20 (governance), Article 21 (cybersecurity risk-management measures) and Article 23 (incident reporting).
 - **DORA**: Regulation (EU) 2022/2554, the five pillars for financial entities: ICT risk management, ICT incident management and reporting, resilience testing, ICT third-party risk, and information sharing.
+- **SOC 2**: AICPA Trust Services Criteria (Security CC1–CC9, plus Availability, Confidentiality, Processing Integrity and Privacy).
 
-For each requirement the mapping gives the ISO 27001 clauses and Annex A controls that cover it, how well they cover it, and **what ISO 27001 does not give you**: the extra work the regulation demands on top of a certified ISMS.
+For each requirement the mapping gives the ISO 27001 clauses and Annex A controls that cover it, how well they cover it, and **what ISO 27001 does not give you**: the extra work each framework demands on top of a certified ISMS.
 
 ## Files
 
