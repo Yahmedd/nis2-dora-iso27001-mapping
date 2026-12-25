@@ -26,6 +26,8 @@ For each requirement the mapping gives the ISO 27001 clauses and Annex A control
 | **Partial** | ISO 27001 covers the topic, but the regulation adds specific obligations (deadlines, scope, formats, frequency) |
 | **Gap** | Not addressed by ISO 27001; needs a separate process or document |
 
+The NIS2 ratings compare ISO 27001 with the text of the directive. Implementing Regulation (EU) 2024/2690 sets more detailed requirements for some digital providers, such as cloud, data centre and managed service providers. Those are not rated here.
+
 ## How to use it
 
 1. Start from your Statement of Applicability (SoA): each mapped control you have already implemented is reusable evidence.

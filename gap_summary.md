@@ -11,6 +11,8 @@ A well-run ISO/IEC 27001:2022 ISMS already covers most of the technical and orga
 | 3 | **Management accountability and training** (Art. 20) | Board-level approval of measures, recorded in management review (cl. 9.3), plus evidenced training for management members |
 | 4 | **Vulnerability disclosure** (Art. 21(2)(e)) | A coordinated vulnerability disclosure policy and a public security contact |
 | 5 | **Secured emergency communications** (Art. 21(2)(j)) | A defined, tested out-of-band channel for crisis situations |
+| 6 | **Supply chain factors** (Art. 21(3)) | Supplier reviews that consider the vulnerabilities specific to each direct supplier, their secure development procedures, and the results of coordinated EU supply chain risk assessments |
+| 7 | **Scope and proportionality** (Art. 21(1)) | An ISMS scope that includes all network and information systems used for operations or services, and a proportionality rationale that considers societal and economic impact |
 
 ## DORA (Regulation (EU) 2022/2554)
 
