@@ -14,9 +14,11 @@ Many SaaS companies need both: **ISO/IEC 27001** for European customers and **SO
 
 ## Coverage (40 criteria groups mapped)
 
-- **Full: 31**: a well-run ISMS already covers them (access, operations, change, vendors, availability, confidentiality).
-- **Partial: 7**: same topic, but SOC 2 expects something more specific.
+- **Full: 26**: a well-run ISMS already covers them (access, operations, change, availability, confidentiality).
+- **Partial: 12**: same topic, but SOC 2 expects something more specific or looks beyond information security.
 - **Gap: 2**: fraud risk assessment and processing integrity.
+
+The ratings assume that the ISMS scope includes the whole system described in the SOC 2 report. They compare ISO 27001 with the wording of each criterion and use the AICPA points of focus to interpret it. The points of focus are guidance, so missing one does not lower a rating by itself.
 
 ## What to add to an ISO 27001 ISMS to pass SOC 2
 
@@ -29,6 +31,9 @@ Many SaaS companies need both: **ISO/IEC 27001** for European customers and **SO
 | 5 | **Code of conduct with acknowledgement** (CC1.1) | Expected evidence for integrity and ethical values |
 | 6 | **Complementary user entity controls** | What customers must do themselves (e.g. manage their own users) |
 | 7 | **Processing integrity / privacy controls** | Only if those categories are in scope; privacy is better served by ISO/IEC 27701 |
+| 8 | **Wider objectives** (CC3.1) | ISO sets information security objectives. SOC 2 also needs the service commitments made to customers |
+| 9 | **Structure, staffing and accountability** (CC1.3 to CC1.5) | Board oversight of the structure, staff retention and succession, and incentives tied to control duties |
+| 10 | **Vendor and partner risk** (CC9.2) | Include business partners, and risks such as a vendor's financial failure |
 
 ## What ISO 27001 requires that SOC 2 does not
 
